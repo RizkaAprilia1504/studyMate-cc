@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # StudyMate
 
 Aplikasi web untuk mengelola mata kuliah dan tugas kuliah.
@@ -74,4 +73,3 @@ Project UAP Praktikum Cloud Computing, Universitas Lampung.
 | Sakinah | 2417051024 |
 | Annisa Syifa Hakim | 2417051019 |
 | Kirana Aditya M | 2417051057 |
-EOF

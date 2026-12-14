@@ -1,3 +1,4 @@
+cat > README.md <<'EOF'
 # StudyMate
 
 Aplikasi web untuk mengelola mata kuliah dan tugas kuliah.
@@ -31,7 +32,20 @@ Project UAP Praktikum Cloud Computing, Universitas Lampung.
 
    Build pertama membutuhkan beberapa menit. Migrasi database berjalan otomatis saat container `app` menyala.
 
-3. Buka aplikasi di browser: http://localhost:8000
+3. Isi data contoh (cukup sekali):
+
+   ```bash
+   docker compose exec app php artisan db:seed
+   ```
+
+4. Buka aplikasi di browser: http://localhost:8000
+
+## Akun Demo
+
+| Peran | Email | Password |
+|---|---|---|
+| Admin | `admin@studymate.test` | `password` |
+| Mahasiswa | `mahasiswa@studymate.test` | `password` |
 
 ## Perintah Berguna
 
@@ -55,6 +69,9 @@ Project UAP Praktikum Cloud Computing, Universitas Lampung.
 
 | Nama | NPM |
 |---|---|
-| [Nama anggota 1] | [NPM] |
-| [Nama anggota 2] | [NPM] |
-| [Nama anggota 3] | [NPM] |
+| Khaila Noverisya N | 2417051022 |
+| Rizka Aprilia | 2417051066 |
+| Sakinah | 2417051024 |
+| Annisa Syifa Hakim | 2417051019 |
+| Kirana Aditya M | 2417051057 |
+EOF
